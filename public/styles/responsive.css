@@ -1,0 +1,64 @@
+/* sm */
+@media (min-width:576px) {}
+
+/* md */
+@media (min-width:768px) {
+    /* 
+    .title,
+    .title-text,
+    .hero-btn {
+        margin-left: 5rem;
+        margin-bottom: 5rem;
+    } */
+
+    .caption-hero {
+        font-size: 12px;
+    }
+
+    .bio-wrapper {
+        text-align: start !important;
+    }
+}
+
+/* lg */
+@media (min-width:992px) {
+    .menu-item {
+        color: #fff !important;
+    }
+
+    .hero-main-title,
+    .caption-hero,
+    .btn-hero {
+        padding-left: 100px;
+    }
+
+    .hero-btn {
+        width: 216px;
+    }
+
+    .hero-title {
+        /* margin-top: 80px; */
+        font-size: 50px;
+    }
+
+    .hero-title-wrapper {
+        height: 100vh;
+    }
+
+    .bio-section {
+        width: 100%;
+        padding-left: 162px;
+        padding-right: 100px;
+        overflow: hidden;
+    }
+
+    .bio-purple-text {
+        font-size: 20px;
+    }
+    .caption-hero{
+        font-size: 1rem;
+    }
+}
+
+/* xl */
+@media (min-width:1200px) {}
